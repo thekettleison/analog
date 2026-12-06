@@ -1,8 +1,14 @@
 {
   "channel": "@MyAnalogJournal",
-  "updated": "2026-12-05T19:52:40.352619+00:00",
+  "updated": "2026-12-06T19:52:30.645667+00:00",
   "min_duration": 1500,
   "videos": [
+    {
+      "id": "a7u6Qrs1NEM",
+      "title": "Budget Balearic: Leftfield Slow Jams with Christian d'Or",
+      "published": "2026-12-06T09:34:56Z",
+      "duration": 3560
+    },
     {
       "id": "OcLPmx5bhtQ",
       "title": "Places of Light: Psychedelic Moods & Soulful Grooves with BeatGirl",

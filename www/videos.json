@@ -1,8 +1,14 @@
 {
   "channel": "@MyAnalogJournal",
-  "updated": "2026-12-19T16:31:20.561409+00:00",
+  "updated": "2026-12-20T16:50:30.121895+00:00",
   "min_duration": 1500,
   "videos": [
+    {
+      "id": "SQyBs-eoXiE",
+      "title": "Unrushed Hour: Meditative Sounds from Around the World with Gülnihal",
+      "published": "2026-12-20T11:00:37Z",
+      "duration": 2117
+    },
     {
       "id": "kuo1xwwkL6g",
       "title": "Broken Beats & Afro-Latin Flavours with Pladedamen",

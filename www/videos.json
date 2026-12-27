@@ -1,8 +1,14 @@
 {
   "channel": "@MyAnalogJournal",
-  "updated": "2026-12-26T17:19:08.280496+00:00",
+  "updated": "2026-12-27T17:47:20.392166+00:00",
   "min_duration": 1500,
   "videos": [
+    {
+      "id": "PctMOyGFLd8",
+      "title": "Ode to the Ocean: Semba, Coladeira, Cumbia & Beyond with Janset",
+      "published": "2026-12-27T10:57:36Z",
+      "duration": 2553
+    },
     {
       "id": "SQyBs-eoXiE",
       "title": "Unrushed Hour: Meditative Sounds from Around the World with Gülnihal",
